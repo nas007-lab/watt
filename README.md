@@ -51,3 +51,7 @@ JUnit and Robolectric tests cover power calculations, monitor, charging states, 
 - [Android screen savers](https://developer.android.com/reference/android/service/dreams/DreamService)
 
 The original application source is made available for inspection. JUnit and Robolectric are test-only dependencies under their own respective licenses; neither is bundled in the APK.
+
+## AI-assisted development
+
+Developed under human direction with AI assistance from OpenAI ChatGPT and Codex. Project design, decisions and release approval remain human-led.
