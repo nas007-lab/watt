@@ -1,0 +1,11 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/tile"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/back"
+    android:gravity="center" android:orientation="vertical" android:paddingHorizontal="8dp" android:paddingVertical="4dp">
+    <TextView android:id="@+id/power" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1.45"
+        android:gravity="bottom|center_horizontal" android:textColor="@color/lemon" android:fontFamily="sans-serif-medium"
+        android:maxLines="1" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="11sp" android:autoSizeMaxTextSize="29sp"
+        android:includeFontPadding="false" android:text="— W"/>
+    <TextView android:id="@+id/detail" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+        android:gravity="top|center_horizontal" android:textColor="#E2E4E2" android:maxLines="1" android:includeFontPadding="false"
+        android:autoSizeTextType="uniform" android:autoSizeMinTextSize="9sp" android:autoSizeMaxTextSize="14sp" android:text="Charging power"/>
+</LinearLayout>

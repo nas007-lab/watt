@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Watt</string>
+    <string name="widget">Watt • Charging power</string>
+    <string name="widget_tip">Live battery power and charge level. Turn on the monitor in Watt.</string>
+    <string name="wall_name">Watt • Lock screen</string>
+    <string name="wall_description">Charging watts near the bottom of your lock screen. Choose the background and position in Watt.</string>
+    <color name="ink">#0B0C0D</color>
+    <color name="lemon">#D9FC68</color>
+    <style name="WattTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/ink</item>
+        <item name="android:windowSplashScreenBackground">@color/ink</item>
+        <item name="android:colorAccent">@color/lemon</item>
+        <item name="android:colorControlActivated">@color/lemon</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">@color/ink</item>
+        <item name="android:statusBarColor">@color/ink</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+</resources>
