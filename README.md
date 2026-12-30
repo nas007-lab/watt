@@ -2,6 +2,19 @@
 
 Watt is a small, entirely on-device utility that estimates live charging power entering your battery. It reads the battery voltage and net charge current from Android's BatteryManager, converts them to watts and presents the reading on a dashboard, notification, widget, lock-screen wallpaper and charging screen saver. No network connection or sign-in is required.
 
+## Screenshots
+
+Simulator-rendered app screens using example battery measurements (18.4 W and 71% charge). These are not measurements from a user's device.
+
+<p>
+  <img src="screenshots/power.png" width="260" alt="Watt charging power dashboard displaying simulated battery readings" />
+  <img src="screenshots/placement.png" width="260" alt="Adjustable wattage badge on an example lock screen" />
+</p>
+
+**Home-screen widget**
+
+<img src="screenshots/widget.png" width="260" alt="Charging power widget with simulated 18.4 watt reading" />
+
 ## Download and setup
 
 Download the signed APK from [Releases](../../releases) (Android 12 or later). This public edition installs as a separate application with an empty set of preferences.
