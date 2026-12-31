@@ -1,6 +1,20 @@
 # Watt — Android charging power meter
 
+See estimated real-time battery charging wattage on Android, rather than just “charging rapidly.” Watt runs entirely on-device, with no account, ads or network access.
+
+**[↓ Download v1.0](https://github.com/nas007-lab/watt/releases/download/v1.0/Watt-1.0.apk)** · [Release notes](https://github.com/nas007-lab/watt/releases/tag/v1.0) · [SHA-256 checksums](https://github.com/nas007-lab/watt/releases/download/v1.0/SHA256SUMS.txt)
+
+Android 12+ · signed APK
+
+[![Watt charging power meter with simulated dashboard and lock-screen display](screenshots/share-card.png)](https://github.com/nas007-lab/watt/releases/tag/v1.0)
+
 Watt is a small, entirely on-device utility that estimates live charging power entering your battery. It reads the battery voltage and net charge current from Android's BatteryManager, converts them to watts and presents the reading on a dashboard, notification, widget, lock-screen wallpaper and charging screen saver. No network connection or sign-in is required.
+
+## Quick start
+
+1. Install the APK.
+2. Enable the charging monitor and optionally allow notifications.
+3. Plug in and choose a notification, widget, wallpaper display or charging screen saver.
 
 ## Screenshots
 
@@ -68,3 +82,17 @@ The original application source is made available for inspection. JUnit and Robo
 ## AI-assisted development
 
 Developed under human direction with AI assistance from OpenAI ChatGPT and Codex. Project design, decisions and release approval remain human-led.
+
+## Frequently asked questions
+
+**Does Watt measure my charger’s actual output?** It estimates net battery input power from Android battery current and voltage; wall and USB charger readings may be different.
+
+**Does it need root or an internet connection?** No.
+
+**Can I see watts on every device’s always-on display?** The operating system and device manufacturer decide which notification icons and wallpaper modes are shown.
+
+## Feedback and related apps
+
+If the app is useful, consider starring it on GitHub so other people can find it. [Report a reproducible bug or suggest an improvement](https://github.com/nas007-lab/watt/issues/new/choose). Please omit private links, account names, serial numbers and personal files from reports.
+
+Other projects: [Chess Game Review](https://github.com/nas007-lab/chess-game-review) · [Android to Windows Backup](https://github.com/nas007-lab/android-to-windows-backup).
